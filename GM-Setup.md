@@ -12,7 +12,7 @@ Set the system to Torchbearer - you should see the logo from page 4 of the Dunge
 
 We ship with default scenes for the four phases of the game. Obviously, you don't have to use them. Start by opening the compendium list and selecting the 'Phase Scenes' compendium:
 
-<img width="1987" height="1088" alt="image" src="https://github.com/user-attachments/assets/00163c28-b6fe-4d08-8b4a-65c6086a2630" />
+<img width="640"  alt="image" src="https://github.com/user-attachments/assets/00163c28-b6fe-4d08-8b4a-65c6086a2630" />
 
 Then drag each scene to the scenes list:
 

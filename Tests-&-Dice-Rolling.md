@@ -134,7 +134,7 @@ One side of the test should decide to be the *initiator* (this is usually, but n
 
 Then another Player, NPC, or Monster can roll against them:
 
-<img width="1027" height="1041" alt="image" src="https://github.com/user-attachments/assets/7ddb637d-7c66-45fa-a63b-9f303c96224a" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/7ddb637d-7c66-45fa-a63b-9f303c96224a" />
 
 Notice the Challenge is set to 'Ulrik - Fighter Test'. When both parties click Finalize, the test will resolve:
 

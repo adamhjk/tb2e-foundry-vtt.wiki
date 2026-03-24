@@ -1,6 +1,6 @@
 The Grind Tracker is modeled after the most excellent GM screen for Torchbearer. It shows the GM what turn it is, what Phase you are in, which players are in what kind of light (and from whom), what kind of container is on their back, their statuses, and what comes next for them when the grind turns.
 
-<img width="1606" height="644" alt="image" src="https://github.com/user-attachments/assets/955ecc06-fcf0-4b13-b812-60fdd9eb6ea3" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/955ecc06-fcf0-4b13-b812-60fdd9eb6ea3" />
 
 The Players do not see the turn count, and cannot configure anything. It is purely a reflection of the GMs state (and attempts to show only what is either already known by the players or would be known if they looked at the GM screen.)
 
@@ -20,7 +20,7 @@ The turn will advance every time you click the 'Advance' button. It will never a
 
 When a player starts a light source, it will appear on the grind tracker:
 
-<img width="640" height="371" alt="image" src="https://github.com/user-attachments/assets/8449a7e7-bd08-41f4-ae46-a3cf44de7a35" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/8449a7e7-bd08-41f4-ae46-a3cf44de7a35" />
 
 It will show what kind of light source it is, that they are holding it, and how many turns it has left.
 

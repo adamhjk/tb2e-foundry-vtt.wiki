@@ -1,5 +1,9 @@
 Tests are the heart of Torchbearer, and they are modeled in Foundry as a dice rolling dialog and post-roll interactions with the chat cards they produce. 
 
+# Test, then Finalize
+
+The flow is always Test to roll the dice, then Finalize in the chat card after in order to apply the effects. This lets you delete rolls you don't want, or that were done improperly, before any automation fires.
+
 # Test Example
 
 Here is an example of rolling an Independent Beginners Luck Carpenter test, with help from another player:
@@ -35,3 +39,88 @@ By default, the test will be an Independent test. Click the test type button to 
 By default, all tests whose obstacle is greater than 0 will have the 'Log Advancement' button checked. When in a conflict, this will be automatically deselected.
 
 ## Dice Pool
+
+Lets you manually set the base dice pool. Many modifiers are added automatically, so this represents the *base* dice pool.
+
+## Obstacle (Ob)
+
+Sets the obstacle for an independent test. 
+
+## Manual Modifiers
+
+You can add manual modifiers by clicking the '+ Add Manual Modifier' button. 
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/3dbac26a-fea4-4329-8eb2-8be4c97034f1" />
+
+Give your modifier a label, then select 'D', 's', or 'Ob', and the number. Press the check-mark to add the modifier. For example, if it is a smokey cavern and hard to breath, you might add 'Smokey', 'Ob', '1':
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/d718d6bc-05b2-4001-9316-787ac71a98c5" />
+
+You can remove manual modifiers by hitting the 'X' next to them.
+
+## Traits
+
+To use traits for or against yourself, expand the Traits section.
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/2eb5b979-f97f-45cb-8253-826ac1e7f411" />
+
+You will see a list of your characters Traits, their level, and buttons to use the trait For yourself, Against yourself, or in a Versus test for your Opponent. 
+
+## Gear & Supplies
+
+Equipped gear & supplies that impact rolls will appear here. Expand the section, click the gear to get the listed benefit.
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/c655ae33-afc8-4de4-bfe6-05f4890c8cdc" />
+
+## Spend Persona 
+
+We show you the calculated persona cost for this roll.
+
+<img width="640" height="208" alt="image" src="https://github.com/user-attachments/assets/a75b067d-70a4-4c2d-9793-0a3eae2db2c9" />
+
+### Gain Advantage 
+
+Add advantage dice! 
+
+### Channeling Nature 
+
+To channel your nature, click the checkbox to add dice equal to your nature. After you roll with your nature channeled, you will be asked if it was within your Nature descriptors (which will influence the automation that fires after you finalize, depending on the results.)
+
+<img width="473" height="752" alt="image" src="https://github.com/user-attachments/assets/0e2db8d6-e2b1-4b1d-ac8f-662049281b8a" />
+
+If it is outside your nature, we will apply tax to your Nature.
+
+If your nature drops to zero, we will show a chat card letting you know it has crumbled:
+
+<img width="468" alt="image" src="https://github.com/user-attachments/assets/cffa3532-a413-47aa-94bf-da209f16e525" />
+
+And automatically reduce your maximum nature.
+
+## Help & Synergy
+
+Expand the Help & Synergy section. 
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/a4d725b4-8fba-4148-aed4-130504deff16" />
+
+To accept help from a party member, click their name. If they have Fate available and want to use Synergy, click the Star next to their name. They will then also log advancement when you finalize the roll. 
+
+## Related Wise (Of Course! and Deeper Understanding)
+
+Expand this box to select one of your wises. This will enable the post-roll use of the 'Of Course!' and 'Deeper Understanding' rules in the chat card.
+
+<img width="460" alt="image" src="https://github.com/user-attachments/assets/c575f7b3-5805-4b4c-b4d1-1ff3de0af7dc" />
+
+Click the buttons after to spend the Fate or Persona.
+
+## Luck
+
+To spend luck to explode 6's (suns), click the Luck button in the chat card.
+
+## I am Wise (Aid)
+
+Expand the I am Wise section to accept Aid from another players Wises.
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/b420d3c4-98d0-424d-9e71-624309449d23" />
+
+
+

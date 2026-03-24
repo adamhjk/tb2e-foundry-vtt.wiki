@@ -150,3 +150,27 @@ You can have more than one spell book. Spells are assigned to the book by settin
 
 Scrolls can be created by clicking add scroll, and will increment the number in the scroll column for the spell that is on the scroll. To create a new scroll, add the spell to your list of arcane spells, then click 'Add Scroll'. Select the spell from the dropdown, and you will have a spell you can cast by scroll.
 
+## Invocations, Relics, and Urdr
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/fdf59ab2-4147-4cbe-97ed-f4ad7681fd3e" />
+
+You can add Invocations to your character sheet by dragging them from the Compendium, or creating them manually. The table tracks their circle, obstacle, burden, and if you have performed it this session. To perform an invocation, click on the praying hands.
+
+Remember that Theurge's can cast any invocation they want - so feel free to add new invocations to your character sheet when you want to cast them.
+
+When you invoke a ritual, your burden will be tracked automatically. 
+
+### Relics
+
+You add relics to your inventory from the compendiums, and they will appear here, linked to the Invocation they cast. 
+
+### Urdr
+
+We track your current Urdr and Burden. When your Burden exceeds your Urdr, we will warn you, and refer you to the pages in the DH for determining Stigmata.
+
+# Biography
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/02bc15f4-3478-4d1c-9de8-e3eb9bced1a9" />
+
+The Biography tab lets you track your free-form biography, add Allies and Enemies, and reminds you of the various level requirements (and a place to track which benefit you choose.
+

@@ -65,3 +65,53 @@ The skills tab lists all the skills. Those you know are in bold. Your specialty 
 Roll any skill by clicking on it. Set its value by changing the number in the box. Pass/Fail pips can be set manually, or will be tracked automatically when you roll.
 
 Roll any skill with a zero value to roll beginners luck. It will then track your learning of that skill. To get back to being able to set a manual value, drop the learning pips to zero.
+
+# Traits & Wises Tab
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/0efa442e-e500-443f-bccf-54dc838381c9" />
+
+Lists your Traits and Wises. 
+
+1. The shield icon identifies this as a Class trait.
+1. The level of the trait
+1. Beneficial uses of the trait this session
+1. Checks earned for this trait this session
+1. Tracks Wise usage - once for a Passed test, once for a Failed Test, and spending Fate and Persona.
+
+# Inventory Tab
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/79733c18-c2ee-498f-ac7e-a9db9fdc570b" />
+
+Inventory is tracked according to positions, as it is on the official character sheet. To add items to your inventory, you can either use the buttons at the top to add an Item and customize it, or you can use the Equipment, Loot, and Magic compendiums - drag an item from the compendium to your inventory. If the slot has space, it will accept it. Or drop it into the inventory without a space, and it will go into an 'Unassigned' space.
+
+1. Light sources, like Candles, Torches, or Lanterns, have a number of turns they remain lit for - in this case, 3. Click the Fire icon to decrement the turn count, which will also automatically decrement as the GM moves the turn count forward.
+1. Containers that hold other items will expand, and you can fill their slots with items.
+1. Containers that hold liquid can hold either water or wine - click the 'WINE' label to turn it into 'WATER'. They also have a number of total draughts, and the draughts remaining. Drinking will eliminate the Hungry & Thirsty condition.
+1. Rations can be consumed by clicking the fork and knife, and will eliminate the Hungry & Thirsty condition.
+1. Sacks can be packed into an inventory slot for storage. Click the scissors to split one sack off, and fill it.
+
+## Equipment, Loot, and Magical Relics
+
+Are laid out in compendiums according to the "Complete Torchbearer Gear List" in the Lore Master's Manual that begins on page 66.
+
+## Removing/Unassigned items
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/e940ab0e-888a-4e0b-9af4-73d3d73aa668" />
+
+Items can be removed from an inventory slot by clicking the 'x' that appears when you hover over them. These items will move to an 'Unassigned' slot, and present you with the list of positions that can hold that item. Clicking 'HEAD 1' will place the item into that slot if it is available.
+
+## Dropping Items
+
+<img width="417" alt="image" src="https://github.com/user-attachments/assets/7c673ca3-f4d7-4bc7-a538-e14a43b954ce" />
+
+First move the item to Unassigned. When hovering over an Unassigned item, you can click the down arrow to Drop it. This will move it to a section that says "Dropped (On the Ground)". To pick things back up, click the Hand, or the position you want it to go back to.
+
+## Modifying Items
+
+You can modify any item. Most frequently this is done to either give it more color (Beautiful Wineskin), or to make it possible to place in your inventory in a slot that is not already configured. To modify an item, hover over it and click the Pencil icon.
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/02d1dc4b-92c5-479d-bbda-456367589941" />
+
+To enable placing a helment in your backpack, for example, click the box next to Pack and set the value to '2'. Now you can stuff your Helmet in your backpack at the cost of 2 slots.
+
+This screen also gives you the page reference for the item.

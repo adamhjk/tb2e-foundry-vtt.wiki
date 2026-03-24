@@ -30,7 +30,7 @@ To make a test, click on the 'hovered' part of an Ability or Skill, or click the
 
 ## Independent / Versus / Disposition
 
-<img width="755" height="832" alt="image" src="https://github.com/user-attachments/assets/f96e0723-b030-43ef-a3f1-4c8f74d35d61" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/f96e0723-b030-43ef-a3f1-4c8f74d35d61" />
 
 By default, the test will be an Independent test. Click the test type button to cycle between independent, versus, or disposition.
 
@@ -122,5 +122,21 @@ Expand the I am Wise section to accept Aid from another players Wises.
 
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/b420d3c4-98d0-424d-9e71-624309449d23" />
 
+# Versus Tests
 
+When making a Versus test, the option to set the obstacle manually disappears. Instead, there is a Challenge drop down:
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/2d3190e9-3896-42bc-b474-2aa145167b4c" />
+
+One side of the test should decide to be the *initiator* (this is usually, but not always, the GM.) They use the test dialog to configure their roll, then make the roll:
+
+<img width="465" height="545" alt="image" src="https://github.com/user-attachments/assets/fd03c841-0b38-4623-88b9-c6afcb66e150" />
+
+Then another Player, NPC, or Monster can roll against them:
+
+<img width="1027" height="1041" alt="image" src="https://github.com/user-attachments/assets/7ddb637d-7c66-45fa-a63b-9f303c96224a" />
+
+Notice the Challenge is set to 'Ulrik - Fighter Test'. When both parties click Finalize, the test will resolve:
+
+<img width="476" height="1235" alt="image" src="https://github.com/user-attachments/assets/cf46da7d-ffff-4ffe-96d1-d8504d579a36" />
 

@@ -189,7 +189,7 @@ In the above Attack/Attack scenario, the Tomb Guardians rolled 4 successes, and 
 
 The team captain can subtract 4 HP from Ulrik directly, and the GM can do the same (and can also subtract the player HP, if that is preferred.)
 
-<img width="1478" height="644" alt="image" src="https://github.com/user-attachments/assets/22cd6a85-6a77-44c9-b200-f5eec5ea259d" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/22cd6a85-6a77-44c9-b200-f5eec5ea259d" />
 
 The resulting HP loss appears on the character sheets, tokens, and in the rail.
 
@@ -215,6 +215,6 @@ When a team reaches 0 disposition, the 'End Conflict' button will appear on the 
 
 ### Conflict Ends
 
-<img width="1206" height="1206" alt="image" src="https://github.com/user-attachments/assets/8750fc7f-ee2d-4902-a073-456f12a40f99" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/8750fc7f-ee2d-4902-a073-456f12a40f99" />
 
 The conflict is then over, and the level of compromise is calculated. You can then click 'End Conflict' to end the conflict.

@@ -34,10 +34,10 @@ We recommend you disable Automatic Token Rotation, since you won't be navigating
 
 Open the settings, then go to configure settings:
 
-<img width="620" alt="image" src="https://github.com/user-attachments/assets/97a34737-7184-4aff-be74-9129869e8642" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/97a34737-7184-4aff-be74-9129869e8642" />
 
 Scroll down and un-select Automatic Token Rotation:
 
-<img width="640" height="1115" alt="image" src="https://github.com/user-attachments/assets/a06605ec-b3ff-4f6f-bc08-59e1aaf8e7e3" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/a06605ec-b3ff-4f6f-bc08-59e1aaf8e7e3" />
 
  

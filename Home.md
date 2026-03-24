@@ -1,6 +1,6 @@
 ## Guides
 
-- [GM Setup](./GM Setup.md): How to set up a Foundry to play Torchbearer
+- [GM Setup](./GM-Setup.md): How to set up a Foundry to play Torchbearer
 - Character Sheets: How to create and play your character
 - Dice Rolling: The various dice rolling mechanics
 - Conflicts: How to use the conflict system

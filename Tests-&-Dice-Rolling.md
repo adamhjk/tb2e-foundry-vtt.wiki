@@ -142,7 +142,7 @@ Notice the Challenge is set to 'Ulrik - Fighter Test'. When both parties click F
 
 # Disposition Tests
 
-<img width="640" height="952" alt="image" src="https://github.com/user-attachments/assets/8a6b8a26-f2c6-44c6-a82c-f11a1ea0b565" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/8a6b8a26-f2c6-44c6-a82c-f11a1ea0b565" />
 
 These are typically rolled by the conflict captain when using the built in conflict tools, but you can roll it manually. The obstacle setting box will be replaced with a 'Base Ability' dropdown. The resulting chat card will show your disposition:
 

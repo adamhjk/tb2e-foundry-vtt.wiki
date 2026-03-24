@@ -115,3 +115,34 @@ You can modify any item. Most frequently this is done to either give it more col
 To enable placing a helment in your backpack, for example, click the box next to Pack and set the value to '2'. Now you can stuff your Helmet in your backpack at the cost of 2 slots.
 
 This screen also gives you the page reference for the item.
+
+# Magic & Invocations
+
+The Magic tab manages arcane spells, the memory palace, spellbooks, scrolls, invocations, relics, and urdr and burden. 
+
+You can add spells, relics, invocations, etc. from the compendiums.
+
+## Arcane Spells & Memory Palace
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/85bc4bab-f199-402f-b0fa-b977456b2ad8" />
+
+The Arcane Spells table lists all the spells available, their circle, how their Obstacle is calculated, if they are in the Wizards library, what Spellbook they are in (if they are in a spell book), if it has been memorized, and if it is on a scroll. 
+
+You can cast the spell with the Wand icon, and remove it with the trash icon.
+
+If a spell is memorized, it will appear in the Memory Palace, taking up the number of slots equal to its circle. You can set the number of slots in your memory palace by setting the number in the upper right of the Memory Palace.
+
+## Casting Spells
+
+You can cast spells that you have memorized, are in your spell book, or are on a scroll. If the same spell is available from multiple spots, you can specify which you want to cast it from (for example, cast from a Scroll rather than your memory palace.)
+
+When casting a spell, it will automatically be removed from the source you cast it from - your memory palace, your spell book, or the scroll, when the roll is finalized.
+
+## Spell books & Scrolls
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/bc664532-8657-456d-88f4-fe2cf24206ca" />
+
+You can have more than one spell book. Spells are assigned to the book by setting the dropdown. You can rename your spell books for easy reference.
+
+Scrolls can be created by clicking add scroll, and will increment the number in the scroll column for the spell that is on the scroll. To create a new scroll, add the spell to your list of arcane spells, then click 'Add Scroll'. Select the spell from the dropdown, and you will have a spell you can cast by scroll.
+

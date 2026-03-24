@@ -176,3 +176,45 @@ The GM follows the identical pattern. The one addition is that they can 'Peek' a
 ## Resolution
 
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/f1fccaf4-bbc9-4b38-9add-3ea6a2c4ad98" />
+
+Now the GM clicks the 'Reveal' button for each Action, showing all the players what both sides have selected.
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/a4bd8cb4-4c73-46b7-ac0b-94fc2aa356ea" />
+
+You can change the action (Independent, Versus, Nothing). If you are the player in control of a character you can click the roll button to roll the dice. The GM can roll for either. 
+
+### Assigning HP Loss/Gain
+
+In the above Attack/Attack scenario, the Tomb Guardians rolled 4 successes, and Ulrik rolled 1. 
+
+The team captain can subtract 4 HP from Ulrik directly, and the GM can do the same (and can also subtract the player HP, if that is preferred.)
+
+<img width="1478" height="644" alt="image" src="https://github.com/user-attachments/assets/22cd6a85-6a77-44c9-b200-f5eec5ea259d" />
+
+The resulting HP loss appears on the character sheets, tokens, and in the rail.
+
+### Reassigning Captain
+
+If the captain is knocked out, they can use the 'Reassign Captain' drop down in the rail to pick another team member as the captain.
+
+### Mark Resolved
+
+When the action has been resolved, the GM clicks 'Marked Resolved', and play moves to the next action.
+
+If the actor was KO'd, you can swap the combatant:
+
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/21027d22-28b1-46b8-9636-1c69fba11950" />
+
+### New Round
+
+If there is disposition remaining on both sides, and all 3 actions have been revealed, the New Round button will appear. Players will go back to selection weapons, scripting, and resolution.
+
+### Zero Disposition
+
+When a team reaches 0 disposition, the 'End Conflict' button will appear on the Resolve screen. 
+
+### Conflict Ends
+
+<img width="1206" height="1206" alt="image" src="https://github.com/user-attachments/assets/8750fc7f-ee2d-4902-a073-456f12a40f99" />
+
+The conflict is then over, and the level of compromise is calculated. You can then click 'End Conflict' to end the conflict.

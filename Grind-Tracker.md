@@ -4,6 +4,8 @@ The Grind Tracker is modeled after the most excellent GM screen for Torchbearer.
 
 The Players do not see the turn count, and cannot configure anything. It is purely a reflection of the GMs state (and attempts to show only what is either already known by the players or would be known if they looked at the GM screen.)
 
+*You open the Grind Tracker by clicking the 'Hourglass' icon in the controls on the left side of the screen.*
+
 # Setting the Turn
 
 You can click on the turn number to set it manually.

@@ -32,4 +32,6 @@ By default, the test will be an Independent test. Click the test type button to 
 
 ## Log Advancement
 
-By default, all tests whose obstacle is greater than 0 will have the 'Log Advancement' button checked. 
+By default, all tests whose obstacle is greater than 0 will have the 'Log Advancement' button checked. When in a conflict, this will be automatically deselected.
+
+## Dice Pool

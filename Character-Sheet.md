@@ -30,7 +30,7 @@ To roll something, click anywhere in the highlighted area. For example, to roll 
 
 ## Who you are
 
-<img width="1206" height="665" alt="image" src="https://github.com/user-attachments/assets/e02c9223-f2df-4cab-ad3b-1f5260345064" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/e02c9223-f2df-4cab-ad3b-1f5260345064" />
 
 Stock & Class only allow the specific combinations the rules allow.  
 

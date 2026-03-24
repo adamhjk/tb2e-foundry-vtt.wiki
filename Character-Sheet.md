@@ -132,6 +132,10 @@ You can cast the spell with the Wand icon, and remove it with the trash icon.
 
 If a spell is memorized, it will appear in the Memory Palace, taking up the number of slots equal to its circle. You can set the number of slots in your memory palace by setting the number in the upper right of the Memory Palace.
 
+## Spell Details
+
+Clicking on the Spell name in the Arcane Spells list will show you the details for the spell. It will also have the page number reference for the spells details.
+
 ## Casting Spells
 
 You can cast spells that you have memorized, are in your spell book, or are on a scroll. If the same spell is available from multiple spots, you can specify which you want to cast it from (for example, cast from a Scroll rather than your memory palace.)
